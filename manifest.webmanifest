@@ -1,12 +1,14 @@
+وبعد الـ rename الزق ده في manifest.webmanifest بدل القديم:
+
 {
   "name": "ڤيزيو",
   "short_name": "ڤيزيو",
   "description": "ڤيزيو: توصيل الأكل والدوا والطرود من إيد لإيد بكل بساطة",
   "lang": "ar",
   "dir": "rtl",
-  "id": "/Wasla/",
-  "start_url": "/Wasla/",
-  "scope": "/Wasla/",
+  "id": "/Vezio/",
+  "start_url": "/Vezio/",
+  "scope": "/Vezio/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0B4FD8",
