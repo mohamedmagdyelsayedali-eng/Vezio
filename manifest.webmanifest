@@ -1,7 +1,7 @@
 {
-  "name": "وصلة",
-  "short_name": "وصلة",
-  "description": "وصلة: توصيل الطرود والشحنات من إيد لإيد بكل بساطة",
+  "name": "ڤيزيو",
+  "short_name": "ڤيزيو",
+  "description": "ڤيزيو: توصيل الأكل والدوا والطرود من إيد لإيد بكل بساطة",
   "lang": "ar",
   "dir": "rtl",
   "id": "/Wasla/",
@@ -9,26 +9,11 @@
   "scope": "/Wasla/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#005bf7",
-  "theme_color": "#005bf7",
+  "background_color": "#0B4FD8",
+  "theme_color": "#0B4FD8",
   "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "icon-maskable-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
